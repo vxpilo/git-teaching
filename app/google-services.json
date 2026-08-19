@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "336033025885",
+    "project_id": "myloginapp-a11e1",
+    "storage_bucket": "myloginapp-a11e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:336033025885:android:fd1a4c3b5a94166791a2b4",
+        "android_client_info": {
+          "package_name": "com.vxpilo.dev.myloginapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6h7n3-enaaIkqMPjU7d343_5N6AxxY4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
